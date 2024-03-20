@@ -2,7 +2,7 @@
 
 1. Sign In Page
 
-This page facilitates user authentication through registered email ID and password. Upon successful authentication, the backend API endpoint [```https://api.folivoraenergy.com/api/customers/login```](https://api.folivoraenergy.com/api/customers/login) is utilized, returning a dataframe containing basic user information and associated projects. Additionally, the `clearProjectTimeOutData()` function is executed to remove any timed-out data from the cache.
+This page facilitates user authentication through registered email ID and password. Upon successful authentication, the backend uses API endpoint [```https://api.folivoraenergy.com/api/customers/login```](https://api.folivoraenergy.com/api/customers/login) is utilized, returning a dataframe containing basic user information and associated projects. Additionally, the `clearProjectTimeOutData()` function is executed to remove any timed-out data from the cache.
 
 2. Project Selection Page
 
